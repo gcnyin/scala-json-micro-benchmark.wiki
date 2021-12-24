@@ -3,11 +3,10 @@ Welcome to the scala-json-micro-benchmark wiki!
 Result:
 
 ```
-[info] Benchmark                         Mode  Cnt        Score         Error  Units
-[info] HelloWorld.circeParse            thrpt    3  1201955.590 ± 3407333.918  ops/s
-[info] HelloWorld.circeSerialization    thrpt    3  1313866.384 ±  787559.186  ops/s
-[info] HelloWorld.jacksonParse          thrpt    3  1814344.164 ± 1036969.707  ops/s
-[info] HelloWorld.jacksonSerialization  thrpt    3  3583824.658 ± 1186229.379  ops/s
-[info] HelloWorld.upickleParse          thrpt    3  2376119.572 ±  507319.333  ops/s
-[info] HelloWorld.upickleSerialization  thrpt    3  2512859.710 ± 3314032.195  ops/s
+[info] Benchmark                                Mode  Cnt        Score         Error  Units
+[info] ParseTest.circeParse                    thrpt    3   964220.534 ±  553583.736  ops/s
+[info] ParseTest.jacksonParse                  thrpt    3  1223378.470 ± 2599340.723  ops/s
+[info] SerializationTest.circeSerialization    thrpt    3   888562.027 ±  314050.331  ops/s
+[info] SerializationTest.jacksonSerialization  thrpt    3  2105409.462 ±  834971.358  ops/s
+[info] SerializationTest.upickleSerialization  thrpt    3  1591844.254 ±  416838.195  ops/s
 ```
