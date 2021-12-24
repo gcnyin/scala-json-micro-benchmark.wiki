@@ -3,12 +3,12 @@ Welcome to the scala-json-micro-benchmark wiki!
 Result:
 
 ```
-[info] Benchmark                                    Mode  Cnt        Score   Error  Units
-[info] JsonParseTest.circeParse                    thrpt    2   923259.397          ops/s
-[info] JsonParseTest.jacksonParse                  thrpt    2  1296176.255          ops/s
-[info] JsonParseTest.upickleParse                  thrpt    2  1222041.917          ops/s
-[info] JsonSerializationTest.circeSerialization    thrpt    2   758895.103          ops/s
-[info] JsonSerializationTest.jacksonSerialization  thrpt    2  2021829.394          ops/s
-[info] JsonSerializationTest.upickleSerialization  thrpt    2  1118938.395          ops/s
-[success] Total time: 256 s (04:16), completed Dec 24, 2021, 9:42:43 PM
+[info] Benchmark                                    Mode  Cnt        Score        Error  Units
+[info] JsonParseTest.circeParse                    thrpt    5   923668.453 ±  36512.434  ops/s
+[info] JsonParseTest.jacksonParse                  thrpt    5  1286723.590 ±  50233.084  ops/s
+[info] JsonParseTest.upickleParse                  thrpt    5  1304961.338 ± 166914.458  ops/s
+[info] JsonSerializationTest.circeSerialization    thrpt    5   805994.793 ±  53566.557  ops/s
+[info] JsonSerializationTest.jacksonSerialization  thrpt    5  2063940.878 ± 168318.278  ops/s
+[info] JsonSerializationTest.json4sSerialization   thrpt    5   305196.587 ±  30687.732  ops/s
+[info] JsonSerializationTest.upickleSerialization  thrpt    5  1170903.366 ±  58051.360  ops/s
 ```
