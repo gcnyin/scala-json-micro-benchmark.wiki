@@ -4,11 +4,12 @@ Result:
 
 ```
 [info] Benchmark                                    Mode  Cnt        Score        Error  Units
-[info] JsonParseTest.circeParse                    thrpt    5   923668.453 ±  36512.434  ops/s
-[info] JsonParseTest.jacksonParse                  thrpt    5  1286723.590 ±  50233.084  ops/s
-[info] JsonParseTest.upickleParse                  thrpt    5  1304961.338 ± 166914.458  ops/s
-[info] JsonSerializationTest.circeSerialization    thrpt    5   805994.793 ±  53566.557  ops/s
-[info] JsonSerializationTest.jacksonSerialization  thrpt    5  2063940.878 ± 168318.278  ops/s
-[info] JsonSerializationTest.json4sSerialization   thrpt    5   305196.587 ±  30687.732  ops/s
-[info] JsonSerializationTest.upickleSerialization  thrpt    5  1170903.366 ±  58051.360  ops/s
+[info] JsonParseTest.circeParse                    thrpt    3   951184.117 ± 279182.005  ops/s
+[info] JsonParseTest.jacksonParse                  thrpt    3  1303145.479 ± 113579.062  ops/s
+[info] JsonParseTest.json4sParse                   thrpt    3   265172.810 ±  26597.300  ops/s
+[info] JsonParseTest.upickleParse                  thrpt    3  1200556.675 ± 244352.179  ops/s
+[info] JsonSerializationTest.circeSerialization    thrpt    3   812814.481 ± 179872.989  ops/s
+[info] JsonSerializationTest.jacksonSerialization  thrpt    3  2112752.730 ± 830320.703  ops/s
+[info] JsonSerializationTest.json4sSerialization   thrpt    3   314266.130 ± 268960.176  ops/s
+[info] JsonSerializationTest.upickleSerialization  thrpt    3  1182589.888 ± 308851.096  ops/s
 ```
