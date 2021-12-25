@@ -1,3 +1,5 @@
+Note! `upickleMessagePack` is not json, for reference only 
+
 ```
 [info] Benchmark                              Mode  Cnt        Score        Error  Units
 [info] JsonParse.circe                       thrpt    3   941292.292 ± 364283.651  ops/s
