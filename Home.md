@@ -1,4 +1,4 @@
-The benchmark is running on [腾讯云轻量应用服务器](https://cloud.tencent.com/product/lighthouse) which is 2c4g.
+The benchmark is running on [TencentCloud Lighthouse](https://cloud.tencent.com/product/lighthouse) which is 2c4g.
 
 Note! `upickleMessagePack` is not json, for reference only.
 
