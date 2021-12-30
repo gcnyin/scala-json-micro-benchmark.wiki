@@ -9,26 +9,26 @@ JsonParse
 
 ```
 [info] Benchmark                              Mode  Cnt        Score        Error  Units
-[info] JsonParse.zioJson                     thrpt    3   647999.114 ±   1943.861  ops/s
-[info] JsonParse.upickleJson                 thrpt    3   628337.532 ± 190466.562  ops/s
-[info] JsonParse.jackson                     thrpt    3   602006.405 ± 450728.710  ops/s
-[info] JsonParse.circe                       thrpt    3   409519.106 ±  18522.565  ops/s
-[info] JsonParse.sprayJson                   thrpt    3   389742.824 ±  96890.661  ops/s
-[info] JsonParse.playJson                    thrpt    3   280254.601 ±  14859.619  ops/s
-[info] JsonParse.json4sNative                thrpt    3   128160.433 ±  45729.908  ops/s
-[info] JsonParse.upickleMessagePack          thrpt    3   990557.353 ±  75755.605  ops/s
+[info] JsonParse.upickleJson                 thrpt    3   731365.301 ±  29667.137  ops/s
+[info] JsonParse.zioJson                     thrpt    3   671657.625 ±  41726.952  ops/s
+[info] JsonParse.jackson                     thrpt    3   610276.029 ±  26699.177  ops/s
+[info] JsonParse.circe                       thrpt    3   508686.443 ± 139888.452  ops/s
+[info] JsonParse.sprayJson                   thrpt    3   445371.766 ±  39023.084  ops/s
+[info] JsonParse.playJson                    thrpt    3   318110.595 ±  15219.836  ops/s
+[info] JsonParse.json4sNative                thrpt    3   141660.635 ±  24913.133  ops/s
+[info] JsonParse.upickleMessagePack          thrpt    3  1225742.223 ±  64472.790  ops/s
 ```
 
 JsonSerialization
 
 ```
 [info] Benchmark                              Mode  Cnt        Score        Error  Units
-[info] JsonSerialization.jackson             thrpt    3  1154175.216 ± 459986.505  ops/s
-[info] JsonSerialization.zioJson             thrpt    3   902200.925 ± 876338.348  ops/s
-[info] JsonSerialization.upickleJson         thrpt    3   707684.730 ±  18550.867  ops/s
-[info] JsonSerialization.sprayJson           thrpt    3   596022.030 ± 323153.062  ops/s
-[info] JsonSerialization.circe               thrpt    3   417732.079 ±  60787.226  ops/s
-[info] JsonSerialization.json4sNative        thrpt    3   173198.486 ±   4174.725  ops/s
-[info] JsonSerialization.playJson            thrpt    3   159616.286 ±   4647.630  ops/s
-[info] JsonSerialization.upickleMessagePack  thrpt    3  1571073.477 ± 218013.039  ops/s
+[info] JsonSerialization.jackson             thrpt    3  1217155.364 ±  44937.689  ops/s
+[info] JsonSerialization.zioJson             thrpt    3   951905.806 ±  12270.225  ops/s
+[info] JsonSerialization.upickleJson         thrpt    3   691326.704 ±  12495.955  ops/s
+[info] JsonSerialization.sprayJson           thrpt    3   573105.703 ±  27121.275  ops/s
+[info] JsonSerialization.circe               thrpt    3   472018.914 ±  26396.819  ops/s
+[info] JsonSerialization.json4sNative        thrpt    3   189860.648 ±   6516.694  ops/s
+[info] JsonSerialization.playJson            thrpt    3   154630.120 ±   8369.659  ops/s
+[info] JsonSerialization.upickleMessagePack  thrpt    3  1593583.805 ±  16085.187  ops/s
 ```
