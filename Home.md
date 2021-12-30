@@ -1,5 +1,7 @@
 Note! `upickleMessagePack` is not json, for reference only 
 
+JsonParse
+
 ```
 [info] Benchmark                              Mode  Cnt        Score        Error  Units
 [info] JsonParse.zioJson                     thrpt    3   647999.114 ±   1943.861  ops/s
@@ -10,7 +12,12 @@ Note! `upickleMessagePack` is not json, for reference only
 [info] JsonParse.playJson                    thrpt    3   280254.601 ±  14859.619  ops/s
 [info] JsonParse.json4sNative                thrpt    3   128160.433 ±  45729.908  ops/s
 [info] JsonParse.upickleMessagePack          thrpt    3   990557.353 ±  75755.605  ops/s
+```
 
+JsonSerialization
+
+```
+[info] Benchmark                              Mode  Cnt        Score        Error  Units
 [info] JsonSerialization.jackson             thrpt    3  1154175.216 ± 459986.505  ops/s
 [info] JsonSerialization.zioJson             thrpt    3   902200.925 ± 876338.348  ops/s
 [info] JsonSerialization.upickleJson         thrpt    3   707684.730 ±  18550.867  ops/s
@@ -19,5 +26,4 @@ Note! `upickleMessagePack` is not json, for reference only
 [info] JsonSerialization.json4sNative        thrpt    3   173198.486 ±   4174.725  ops/s
 [info] JsonSerialization.playJson            thrpt    3   159616.286 ±   4647.630  ops/s
 [info] JsonSerialization.upickleMessagePack  thrpt    3  1571073.477 ± 218013.039  ops/s
-
 ```
