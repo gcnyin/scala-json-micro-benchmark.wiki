@@ -1,6 +1,9 @@
 Benchmarked on [TencentCloud Lighthouse](https://cloud.tencent.com/product/lighthouse) 2c4g.
 
-Note! `upickleMessagePack` is not json, for reference only.
+Note!
+
+- `upickleMessagePack` is not json, for reference only.
+- `JsonParse.upickleJson`'s json format is not compatible with others
 
 JsonParse
 
